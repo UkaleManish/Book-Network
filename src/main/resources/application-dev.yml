@@ -1,0 +1,48 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/book_social_network
+    username: postgres
+    password: manish1818
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+    database: postgresql
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+  mail:
+    host: sandbox.smtp.mailtrap.io
+    port: 2525
+    username: ceef4b9cfc24fe
+    password: 3af299435c549d
+    properties:
+      mail:
+        smtp:
+          trust: '*'
+        auth: true
+        starttls:
+            enable: true
+        connectiontimeout: 5000
+        timeout: 3000
+        writetimeout: 5000
+application:
+  security:
+    jwt:
+      secret-key: gEAOLk/iuS0BEuSpGVfPscrKXi8ucEsYSKAKxe0l0+s=
+      expiration: 86400000
+  mailing:
+    frontend:
+      activation-url: http://localhost:8088/api/v1/auth/activate-account
+  file:
+    uploads:
+      photos-output-path: ./uploads
+server:
+  port: 8088
+
+logging:
+  level:
+    org.springframework.security: TRACE

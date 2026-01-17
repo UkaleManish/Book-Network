@@ -1,4 +1,4 @@
-API Endpoint Testing Guide
+API Endpoint Testing Guide ---
 ==========================
 
 This document describes manual testing steps for the Book Network backend API (sequential, start → register → authenticate → test books & feedbacks).
